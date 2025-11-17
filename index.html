@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="startMenu" class="menu">
+    <h1>Number Guessing Game</h1>
+    <button onclick="startGame()">Start Game</button>
+    <button onclick="openSettings()">Settings</button>
+    <button onclick="openStats()">Stats</button>
+  </div>
+
+  <div id="settingsMenu" class="menu hidden">
+    <h2>Settings</h2>
+    <label for="difficulty">Difficulty:</label>
+    <select id="difficulty">
+      <option value="easy">Easy (1–50)</option>
+      <option value="medium" selected>Medium (1–100)</option>
+      <option value="hard">Hard (1–200)</option>
+    </select>
+    <button onclick="backToStart()">Back</button>
+  </div>
+
+  <div id="statsMenu" class="menu hidden">
+    <h2>Stats</h2>
+    <p>Experience Level: <span id="expLevel">0</span></p>
+    <p>Games Played: <span id="gamesPlayed">0</span></p>
+    <p>Games Won: <span id="gamesWon">0</span></p>
+    <button onclick="backToStart()">Back</button>
+  </div>
+
+  <div id="gameContainer" class="game-container hidden">
+    <h1>Number Guessing Game</h1>
+    <p id="rangeText">Guess a number between <strong>1</strong> and <strong>100</strong></p>
+    <input type="number" id="guessInput" placeholder="Enter your guess" />
+    <button id="guessBtn">Guess</button>
+    <p id="feedbackTitle" class="feedback-title"></p>
+    <button id="restartBtn" class="hidden">Play Again</button>
+    <button id="backBtn">Back to Menu</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
